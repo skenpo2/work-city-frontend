@@ -1,4 +1,3 @@
-// App.js
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { AuthProvider } from './contexts/AuthContext';
@@ -12,10 +11,8 @@ import ClientDashboard from './pages/ClientDashboard';
 import AddEditClient from './pages/AddEditClient';
 import ClientProfile from './pages/ClientProfile';
 import ProjectDashboard from './pages/ProjectDashboard';
-import AddEditProject from './pages/AddEditProject';
 import NotFound from './pages/NotFound';
-
-import './styles/globals.css';
+import AddEditProject from './pages/AddEditProject.jsx';
 
 const App = () => {
   return (
